@@ -17,9 +17,3 @@ Welcome to **Portfolio**! This repository is a simple, yet elegant personal port
 ## License
 
 This project is open-source and available under the [MIT License](LICENSE).
-
----
-
-## Credits
-
-Created with 💻 and 🎨 using HTML and CSS. Perfect for showcasing your talent and creativity!
